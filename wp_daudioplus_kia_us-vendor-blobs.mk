@@ -17,9 +17,6 @@
 PRODUCT_COPY_FILES += \
     vendor/telechips/wp_daudioplus_kia_us/proprietary/vendor/firmware/bcm4349.hcd:system/vendor/firmware/bcm4349.hcd \
     vendor/telechips/wp_daudioplus_kia_us/proprietary/vendor/lib/egl/libGLES_mali.so:system/vendor/lib/egl/libGLES_mali.so \
-    vendor/telechips/wp_daudioplus_kia_us/proprietary/lib/libOMX.TCC.base.so:system/lib/libOMX.TCC.base.so \
-    vendor/telechips/wp_daudioplus_kia_us/proprietary/lib/libOMX.TCC.VideoDec.so:system/lib/libOMX.TCC.VideoDec.so \
-    vendor/telechips/wp_daudioplus_kia_us/proprietary/lib/libOMX.TCC.VPUDec.so:system/lib/libOMX.TCC.VPUDec.so \
     vendor/telechips/wp_daudioplus_kia_us/proprietary/wifi/89359.clm_blob:system/wifi/89359.clm_blob \
     vendor/telechips/wp_daudioplus_kia_us/proprietary/wifi/bcmdhd.cal:system/wifi/bcmdhd.cal \
     vendor/telechips/wp_daudioplus_kia_us/proprietary/wifi/fw_bcmdhd.bin:system/wifi/fw_bcmdhd.bin
